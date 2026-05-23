@@ -1,0 +1,2 @@
+# HisobX
+Yo'ldagi pul
