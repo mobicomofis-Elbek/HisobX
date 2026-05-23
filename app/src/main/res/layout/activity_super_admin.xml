@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0f172a">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/superadmin_paneli"
+        android:textColor="#bef264"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/do_konlar_bo_yicha_delta_tahlili"
+        android:textColor="#94a3b8"
+        android:textSize="16sp"
+        android:layout_marginBottom="30dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerAdminShops"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="#bef264"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnLoadData"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/hisobotni_yuklash"
+        android:textColor="#000000"
+        android:backgroundTint="#bef264"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1e293b"
+        android:padding="20dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvTotalSales"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/jami_savdo_0_00"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalHandover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/jami_topshirildi_0_00"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#334155"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDelta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/delta_0_00"
+            android:textColor="#bef264"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnClosePeriod"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/ushbu_davrni_yopish_lock_period"
+            android:textColor="#ffffff"
+            android:backgroundTint="#ef4444"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:enabled="false"/>
+
+    </LinearLayout>
+
+</LinearLayout>

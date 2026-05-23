@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MobicomMobile</string>
+    <string name="ushbu_davrni_yopish_lock_period">Ushbu Davrni Yopish (Lock Period)</string>
+    <string name="delta_0_00">DELTA: $0.00</string>
+    <string name="jami_topshirildi_0_00">Jami Topshirildi: $0.00</string>
+    <string name="jami_savdo_0_00">Jami Savdo: $0.00</string>
+    <string name="hisobotni_yuklash">Hisobotni Yuklash</string>
+    <string name="do_konlar_bo_yicha_delta_tahlili">Do\'konlar bo\'yicha Delta tahlili</string>
+    <string name="superadmin_paneli">Superadmin Paneli</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

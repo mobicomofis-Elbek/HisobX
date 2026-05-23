@@ -1,0 +1,56 @@
+/build
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.navigation/
+
+# Generated files
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase
+google-services.json
+
+# Keystore
+*.jks
+*.keystore
+
+# Kotlin cache
+.kotlin/
+
+# Temporary
+temp/
+.tmp/
+
+# Mac
+*.swp
+
+# Generated
+bin/
+gen/
+out/
+
+# Crashlytics
+com_crashlytics_export_strings.xml
+
+# Secrets
+secrets.properties

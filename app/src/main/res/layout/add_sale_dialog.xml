@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/edtDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:clickable="true"
+            android:hint="Date"/>
+
+        <EditText
+            android:id="@+id/edtUsd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="USD"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/edtUzs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="UZS"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/edtRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Internal Rate"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnSaveSale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save"/>
+    </LinearLayout>
+
+</ScrollView>

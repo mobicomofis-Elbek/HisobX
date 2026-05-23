@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txtMonth"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="May 2026"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:background="#EEEEEE"/>
+
+            <TextView
+                android:id="@+id/txtStore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Store: 40"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtSalesUsd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Savdo USD: 0"/>
+
+        <TextView
+            android:id="@+id/txtSalesUzs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Savdo UZS: 0"/>
+
+        <TextView
+            android:id="@+id/txtSubUsd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Topshirilgan USD: 0"/>
+
+        <TextView
+            android:id="@+id/txtSubUzs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Topshirilgan UZS: 0"/>
+
+        <Button
+            android:id="@+id/btnCloseMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HISOBNI YOPISH"/>
+
+        <EditText
+            android:id="@+id/edtReconRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Recon Rate"
+            android:inputType="numberDecimal"/>
+
+        <TextView
+            android:id="@+id/txtFinalDebt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Final Debt: 0 UZS"
+            android:textStyle="bold"
+            android:textSize="20sp"/>
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Holat"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/txtRequiredUsd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Required USD: 0"/>
+
+        <TextView
+            android:id="@+id/txtRequiredUzs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Required UZS: 0"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Savdolar"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnAddSale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Savdo"
+            android:layout_marginStart="12dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Topshirilgan pullar"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnAddSubmission"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Topshirish"
+            android:layout_marginStart="12dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSubmissions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"/>
+
+    </LinearLayout>
+
+</ScrollView>
